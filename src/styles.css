@@ -1,26 +1,29 @@
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
 @font-face {
     font-family: "Roboto";
-    src: url("/public/fonts/Roboto-Regular.ttf");
+    src: url("../public/fonts/Roboto-Regular.ttf");
     font-weight: normal;
 }
 
 @font-face {
     font-family: "Roboto";
-    src: url("/public/fonts/Roboto-Bold.ttf");
+    src: url("../public/fonts/Roboto-Bold.ttf");
     font-weight: bold;
 }
 
 @font-face {
     font-family: "Roboto";
-    src: url("/public/fonts/Roboto-Medium.ttf");
+    src: url("../public/fonts/Roboto-Medium.ttf");
     font-weight: 500;
 }
 
-html, body {
+html,
+body {
     margin: 0;
     color: #111111;
     font-family: "Roboto", sans-serif;
@@ -28,7 +31,7 @@ html, body {
 
 body {
     background: #FDFDFD;
-} 
+}
 
 .button:disabled {
     cursor: not-allowed;
@@ -90,7 +93,8 @@ body {
     opacity: .85;
 }
 
-input, textarea {
+input,
+textarea {
     width: 100%;
     border: 0;
     outline: none;
@@ -106,7 +110,8 @@ textarea {
     padding: 2px 0;
 }
 
-input::placeholder, textarea::placeholder {
+input::placeholder,
+textarea::placeholder {
     color: #7C7C7C;
 }
 
@@ -114,4 +119,20 @@ input::placeholder, textarea::placeholder {
     border-color: rgba(0, 0, 0, 0.20);
     box-shadow: 0 0 0 4px rgba(255, 204, 0, 0.35);
     background: rgba(255, 255, 255, 0.75);
+}
+
+.button {
+    border: 0;
+    outline: none;
+    height: 44px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform .08s ease, opacity .12s ease;
+    background: #ffcc00;
+    color: #111111;
+    text-align: center;
+    text-decoration: none;
 }
